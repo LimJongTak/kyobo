@@ -3,6 +3,8 @@
 국립순천대학교 AI인재양성부트캠프사업단 구독형 전자책 이용 대상 확인 서비스입니다.
 교직원이 사번으로 이용 대상인지 확인하고, PC와 모바일 이용방법을 볼 수 있습니다.
 
+서비스 주소: https://kyobo-746ff.web.app
+
 ## 구조
 
 | 위치 | 내용 |
@@ -52,6 +54,8 @@ firebase functions:secrets:set STAFF_PEPPER --project <프로젝트ID>       # 3
 firebase functions:secrets:set INITIAL_PASSWORD --project <프로젝트ID>
 firebase deploy --project <프로젝트ID>
 ```
+
+비밀 값을 바꾼 뒤에는 `firebase deploy --only functions --project <프로젝트ID>`로 함수를 다시 배포해야 적용됩니다.
 
 ## 명단 갱신
 
