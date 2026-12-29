@@ -1,0 +1,8 @@
+{
+  "name": "ebook-eligibility",
+  "private": true,
+  "scripts": {
+    "dev": "firebase emulators:start --project demo-ebook",
+    "test": "firebase emulators:exec --project demo-ebook \"node --test test/*.test.mjs\""
+  }
+}

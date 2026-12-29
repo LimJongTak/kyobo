@@ -1,0 +1,10 @@
+node_modules/
+.firebase/
+.firebaserc
+.secret.local
+.env*
+*.log
+# 명단 파일은 절대 저장소에 넣지 않습니다
+*.xlsx
+*.xls
+*.csv

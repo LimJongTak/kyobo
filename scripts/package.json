@@ -1,0 +1,9 @@
+{
+  "name": "ebook-eligibility-scripts",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "firebase-admin": "^14.7.0",
+    "read-excel-file": "^9.3.33"
+  }
+}
